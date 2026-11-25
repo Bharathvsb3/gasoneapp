@@ -6,7 +6,7 @@
     "background_color": "#ffffff",
     "theme_color": "#0A5FD8",
     "description": "Smart Collection Management for Gas Agencies",
-    "orientation": "portrait-primary",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {
